@@ -125,6 +125,6 @@
     @apply bg-background text-foreground;
   }
   html {
-    @apply font-sans;
-  }
+  font-family: var(--font-barlow-condensed), sans-serif;
+}
 }
