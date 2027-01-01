@@ -16,3 +16,10 @@ export interface StepsDef{
     title: string; 
     text: string; 
 }
+
+export interface ReviewDef{
+    dark: boolean; 
+    note: string; 
+    text: string; 
+    author: string; 
+}
